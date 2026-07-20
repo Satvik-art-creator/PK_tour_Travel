@@ -1,0 +1,88 @@
+@import "tailwindcss";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-bg: #FFFFFF;
+  --color-bg-alt: #F7F5F2;
+  --color-primary-brand: #D97706;
+  --color-primary-dark: #B45309;
+  --color-accent-brand: #16A34A;
+  --color-accent-dark: #128038;
+  --color-text-primary: #1F2937;
+  --color-text-secondary: #4B5563;
+  --color-border-brand: #E5E7EB;
+  --color-warning: #DC2626;
+
+  --font-sans: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-poppins), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+
+  --spacing-1: 8px;
+  --spacing-2: 16px;
+  --spacing-3: 24px;
+  --spacing-4: 32px;
+  --spacing-6: 48px;
+  --spacing-8: 64px;
+  --spacing-12: 96px;
+
+  /* Shadcn variables mapped to our design system */
+  --color-background: var(--color-bg);
+  --color-foreground: var(--color-text-primary);
+  
+  --color-card: var(--color-bg);
+  --color-card-foreground: var(--color-text-primary);
+  
+  --color-popover: var(--color-bg);
+  --color-popover-foreground: var(--color-text-primary);
+  
+  --color-primary: var(--color-primary-brand);
+  --color-primary-foreground: #FFFFFF;
+  
+  --color-secondary: var(--color-bg-alt);
+  --color-secondary-foreground: var(--color-text-primary);
+  
+  --color-muted: var(--color-bg-alt);
+  --color-muted-foreground: var(--color-text-secondary);
+  
+  --color-accent: var(--color-bg-alt);
+  --color-accent-foreground: var(--color-text-primary);
+  
+  --color-destructive: var(--color-warning);
+  --color-destructive-foreground: #FFFFFF;
+
+  --color-border: var(--color-border-brand);
+  --color-input: var(--color-border-brand);
+  --color-ring: var(--color-primary-brand);
+  
+  --radius-sm: calc(0.5rem - 4px);
+  --radius-md: calc(0.5rem - 2px);
+  --radius-lg: 0.5rem;
+  --radius-xl: calc(0.5rem + 4px);
+  --radius-2xl: calc(0.5rem + 8px);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text-primary);
+    font-family: var(--font-body);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: var(--color-text-primary);
+  }
+}
+
+@media (min-width: 768px) {
+  .mobile-only-toggle {
+    display: none !important;
+  }
+}
