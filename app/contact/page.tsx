@@ -5,8 +5,6 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Phone, MessageCircle, Clock } from "lucide-react";
 import { siteConfig } from "@/data/site-config";
 import Link from "next/link";
-import { cn } from "@/lib/utils";
-import { buttonVariants } from "@/components/ui/button";
 import { whatsappLink, telLink } from "@/lib/whatsapp";
 
 export const metadata: Metadata = {
@@ -26,7 +24,7 @@ export default function ContactPage() {
               Contact Us
             </h1>
             <p className="text-lg text-muted-foreground">
-              Have a question, or ready to book? Reach us directly — we're available 24×7.
+              Have a question, or ready to book? Reach us directly — we&apos;re available 24×7.
             </p>
           </div>
         </section>

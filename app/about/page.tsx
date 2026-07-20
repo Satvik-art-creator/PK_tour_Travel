@@ -24,7 +24,7 @@ export default function AboutPage() {
               About PK Tour and Travels
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              PK Tour and Travels is a Gurugram and Delhi-based taxi service, offering reliable outstation cab rides to destinations across India. We focus on transparent pricing, professional drivers, and a comfortable ride from start to finish — whether it's a family trip, a business journey, or a one-way drop.
+              PK Tour and Travels is a Gurugram and Delhi-based taxi service, offering reliable outstation cab rides to destinations across India. We focus on transparent pricing, professional drivers, and a comfortable ride from start to finish — whether it&apos;s a family trip, a business journey, or a one-way drop.
             </p>
           </div>
         </section>

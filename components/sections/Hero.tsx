@@ -9,7 +9,7 @@ export function Hero() {
       <div className="absolute inset-0 bg-black/50 z-10" />
       <div className="container relative z-20 mx-auto px-4 text-center text-white">
         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-white">
-          Gurugram & Delhi's Trusted Taxi & Delivery Services — All India Routes
+          Gurugram &amp; Delhi&apos;s Trusted Taxi &amp; Delivery Services — All India Routes
         </h1>
         <p className="text-lg md:text-xl mb-8 max-w-2xl mx-auto text-gray-200">
           Transparent per-km pricing, professional drivers, and clean, comfortable cars for every outstation journey.

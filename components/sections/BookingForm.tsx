@@ -65,7 +65,7 @@ export function BookingForm() {
         </h2>
         <p className="text-center text-muted-foreground mb-6">
           Fill in details and send us a booking request on WhatsApp —
-          we'll confirm your fare and availability directly.
+          we&apos;ll confirm your fare and availability directly.
         </p>
 
         {/* Highlighted Policy Notices */}

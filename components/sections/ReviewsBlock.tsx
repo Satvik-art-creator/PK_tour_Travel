@@ -13,7 +13,7 @@ export function ReviewsBlock() {
                 <div className="flex gap-1 text-primary mb-4 text-lg">
                   {"★".repeat(review.rating) + "☆".repeat(5 - review.rating)}
                 </div>
-                <p className="text-muted-foreground italic mb-4">"{review.text}"</p>
+                <p className="text-muted-foreground italic mb-4">&quot;{review.text}&quot;</p>
                 <p className="font-semibold">— {review.name}</p>
               </CardContent>
             </Card>
