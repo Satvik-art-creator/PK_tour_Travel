@@ -9,7 +9,7 @@ export function Footer() {
     <footer className="bg-background border-t border-border pt-16 pb-8">
       <div className="container mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
         <div className="space-y-4">
-          <div className="mb-2"><BrandLogo /></div>
+          <div className="mb-2"><BrandLogo imgClassName="h-20 sm:h-24 md:h-28 max-h-[112px]" /></div>
           <p className="text-sm font-medium text-foreground mb-2">
             Ride Comfortable. Travel Trusted.
           </p>

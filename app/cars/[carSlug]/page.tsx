@@ -65,7 +65,7 @@ export default async function CarPage({ params }: Props) {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
               <div className="bg-muted h-64 md:h-96 rounded-xl flex items-center justify-center text-muted-foreground shadow-inner overflow-hidden relative">
                 <Image 
-                  src={`/images/cars/${car.slug}.webp`} 
+                  src={`/images/cars/${car.image}`} 
                   alt={`${car.name} taxi for Gurugram outstation trips`} 
                   fill
                   className="object-cover"
@@ -73,9 +73,12 @@ export default async function CarPage({ params }: Props) {
               </div>
               <div className="space-y-6">
                 <h1 className="text-4xl md:text-5xl font-bold">{car.name} Taxi</h1>
-                <p className="text-xl text-primary font-medium">
-                  {car.seats} Seats · {car.ac ? "AC" : "Non-AC"} · ₹{car.ratePerKm}/km
-                </p>
+                <div className="flex flex-wrap items-center gap-3">
+                  <span className="text-xl text-primary font-bold">{car.seats} Seats · {car.ac ? "AC" : "Non-AC"} · ₹{car.ratePerKm}/km</span>
+                  <span className="text-xs font-bold text-amber-800 bg-amber-100 dark:bg-amber-950/60 dark:text-amber-300 px-3 py-1 rounded-md border border-amber-300 dark:border-amber-700 shadow-sm">
+                    + TOLL TAX + PARKING + MCD EXTRA
+                  </span>
+                </div>
                 <p className="text-lg text-muted-foreground">
                   Book the {car.name} for your next outstation trip or parcel delivery — comfortable, well-maintained, and ready when you are.
                 </p>
@@ -85,9 +88,11 @@ export default async function CarPage({ params }: Props) {
                       ? "Full-vehicle private booking. Same fixed rate applies whether you use it for parcel delivery, for 1 person, or for up to 4 passengers."
                       : "Full-vehicle private booking only — the entire car is reserved for your party."}
                   </p>
-                  <p className="text-xs font-semibold text-amber-700 bg-amber-50 dark:bg-amber-950/20 dark:text-amber-400 px-3 py-2 rounded-lg border border-amber-200/40 inline-block">
-                    ⏱️ Advance Booking: Must be booked at least 24 hours before pickup.
-                  </p>
+                  <div className="flex flex-wrap gap-2">
+                    <p className="text-xs font-semibold text-amber-700 bg-amber-50 dark:bg-amber-950/20 dark:text-amber-400 px-3 py-2 rounded-lg border border-amber-200/40 inline-block">
+                      ⏱️ Advance Booking: Must be booked at least 24 hours before pickup.
+                    </p>
+                  </div>
                 </div>
                 <div className="pt-6">
                   <a href={whatsappLink(0, `I want to book ${car.name} taxi`)} target="_blank" rel="noopener noreferrer" className={cn(buttonVariants({ size: "lg" }), "bg-[#16A34A] hover:bg-[#128038] text-white")}>

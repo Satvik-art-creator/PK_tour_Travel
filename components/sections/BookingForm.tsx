@@ -140,7 +140,7 @@ export function BookingForm() {
             >
               {cars.map((car) => (
                 <option key={car.slug} value={car.slug}>
-                  {car.name} ({car.seats} Seats) — ₹{car.ratePerKm}/km
+                  {car.name} ({car.seats} Seats) — ₹{car.ratePerKm}/km (+ TOLL TAX, PARKING & MCD EXTRA)
                 </option>
               ))}
             </select>
@@ -229,8 +229,8 @@ export function BookingForm() {
           </div>
           
           <div className="pt-2">
-            <p className="text-xs text-muted-foreground inline-block bg-background/50 px-3 py-1 rounded-full border border-primary/5">
-              Toll &amp; parking extra. Booking must be made 24 hours in advance. Advance is non-refundable.
+            <p className="text-xs font-bold text-amber-800 bg-amber-100 dark:bg-amber-950/60 dark:text-amber-300 px-3.5 py-1.5 rounded-lg border border-amber-300 dark:border-amber-700 inline-block shadow-sm">
+              🏷️ TOLL TAX + PARKING + MCD CHARGES ARE EXTRA ON ALL VEHICLES
             </p>
           </div>
         </div>

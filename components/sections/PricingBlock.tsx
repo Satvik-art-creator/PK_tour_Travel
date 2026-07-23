@@ -12,13 +12,19 @@ export function PricingBlock() {
           Per-km rates by car model — no hidden charges.
         </p>
 
+        {/* Highlighted Extra Charges Notice Banner */}
+        <div className="mb-6 bg-amber-50 dark:bg-amber-950/40 border border-amber-300 dark:border-amber-700 rounded-xl p-3.5 text-center text-amber-900 dark:text-amber-200 font-bold text-sm shadow-sm flex items-center justify-center gap-2">
+          <span>🏷️</span>
+          <span>NOTE: TOLL TAX + PARKING + MCD CHARGES ARE EXTRA FOR ALL VEHICLES</span>
+        </div>
+
         <Card className="shadow-sm border-primary/20 overflow-hidden">
           <CardContent className="p-0">
             <table className="w-full text-sm">
               <thead>
                 <tr className="bg-primary/5 border-b border-border">
                   <th className="text-left px-6 py-3 font-semibold">Car</th>
-                  <th className="text-right px-6 py-3 font-semibold">Rate</th>
+                  <th className="text-right px-6 py-3 font-semibold">Base Rate &amp; Extra Charges</th>
                 </tr>
               </thead>
               <tbody>
@@ -27,9 +33,14 @@ export function PricingBlock() {
                     key={car.slug}
                     className={i < cars.length - 1 ? "border-b border-border" : ""}
                   >
-                    <td className="px-6 py-3 font-medium">{car.name}</td>
-                    <td className="px-6 py-3 text-right text-primary font-semibold">
-                      ₹{car.ratePerKm}/km
+                    <td className="px-6 py-4 font-medium text-base">{car.name}</td>
+                    <td className="px-6 py-4 text-right">
+                      <div className="flex flex-col sm:flex-row items-end sm:items-center justify-end gap-1.5 sm:gap-2">
+                        <span className="text-primary font-bold text-base">₹{car.ratePerKm}/km</span>
+                        <span className="text-[10px] sm:text-xs font-bold text-amber-700 bg-amber-50 dark:bg-amber-950/40 dark:text-amber-300 px-2 py-0.5 rounded border border-amber-300 dark:border-amber-800">
+                          + TOLL TAX + PARKING + MCD EXTRA
+                        </span>
+                      </div>
                     </td>
                   </tr>
                 ))}
@@ -86,8 +97,8 @@ export function PricingBlock() {
           </div>
 
           <div className="text-center pt-4 border-t border-border/80">
-            <p className="text-xs text-muted-foreground leading-relaxed">
-              * Toll taxes and parking charges are extra and will be confirmed at the time of booking. Advance payment is non-refundable if cancelled by the customer.
+            <p className="text-xs text-muted-foreground leading-relaxed font-medium">
+              * <strong className="text-amber-700 dark:text-amber-400">TOLL TAX + PARKING + MCD CHARGES</strong> are extra and will be confirmed at booking time. Advance payment is non-refundable if cancelled by customer.
             </p>
           </div>
         </div>
