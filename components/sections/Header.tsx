@@ -21,15 +21,13 @@ const NAV_LINKS = [
 
 export function Header() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [mounted, setMounted] = useState(false);
+
   const pathname = usePathname();
 
-  useEffect(() => {
-    setMounted(true);
-  }, []);
+
 
   const checkIsActive = (href: string) => {
-    if (!mounted || !pathname) return false;
+    if (!pathname) return false;
     if (href === "/") return pathname === "/";
     if (href.startsWith("/#") || href.startsWith("#")) return false;
     return pathname.startsWith(href);
